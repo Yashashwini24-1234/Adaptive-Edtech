@@ -1,0 +1,17 @@
+cd backend  -->>  uvicorn main:app --reload(in backend/)
+cd frontend -->>  streamlit run app.py (in frontend/)
+
+in two different command prompts, they have to run at same time
+both are running properly
+
+Input:
+UserID
+Example: learner123
+
+Button:
+Fetch Profile
+output:
+{
+    "user_id":"learner123"
+    "profile":"Sample learner profile"
+}
